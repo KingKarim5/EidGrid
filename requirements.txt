@@ -1,0 +1,11 @@
+duckdb
+pandas
+numpy
+matplotlib
+openpyxl
+lightgbm
+torch
+chronos-forecasting
+streamlit
+altair
+pyarrow

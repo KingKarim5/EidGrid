@@ -1,0 +1,31 @@
+setup,eid_mae,eid_pct,ramadan_mae,ramadan_pct,ordinary_mae,ordinary_pct,lead,eid26_mae,eid26_pct
+1. Same hour last week,2103.0,17.8,1426.0,12.0,1035.0,8.9,1,3703.0,35.5
+1b. Last week x average past Eid effect,1410.0,11.9,1478.0,12.4,1006.0,8.6,1,2156.0,20.7
+"2. LightGBM, trained",576.0,4.9,433.0,3.6,400.0,3.4,1,783.0,7.5
+2b. LightGBM without replay,589.0,5.0,435.0,3.7,397.0,3.4,1,851.0,8.2
+3. Chronos-2 alone,641.0,5.4,425.0,3.6,382.0,3.3,1,956.0,9.2
+4. + holiday flag,641.0,5.4,396.0,3.3,376.0,3.2,1,890.0,8.5
+4b. + holiday flag and weather,622.0,5.3,348.0,2.9,321.0,2.8,1,759.0,7.3
+5. + Eid clock and weather,607.0,5.1,362.0,3.0,324.0,2.8,1,743.0,7.1
+"6. + Eid replay, last year",570.0,4.8,365.0,3.1,326.0,2.8,1,745.0,7.1
+"6b. + Eid replay, average of past years",526.0,4.5,353.0,3.0,326.0,2.8,1,721.0,6.9
+6c. + last year's Eid placed in its history,604.0,5.1,361.0,3.0,324.0,2.8,1,729.0,7.0
+"6d. Eid effect taken out, then replayed",413.0,3.5,398.0,3.3,320.0,2.7,1,515.0,4.9
+"6e. Eid days hidden, then effect replayed",936.0,7.9,565.0,4.8,359.0,3.1,1,1359.0,13.0
+7. Average of LightGBM and 6b,513.0,4.3,350.0,2.9,329.0,2.8,1,712.0,6.8
+7b. Average of LightGBM and 6d,434.0,3.7,364.0,3.1,325.0,2.8,1,607.0,5.8
+1. Same hour last week,2103.0,17.8,1426.0,12.0,1035.0,8.9,7,3703.0,35.5
+1b. Last week x average past Eid effect,1410.0,11.9,1478.0,12.4,1006.0,8.6,7,2156.0,20.7
+"2. LightGBM, trained",843.0,7.1,497.0,4.2,549.0,4.7,7,1321.0,12.7
+2b. LightGBM without replay,923.0,7.8,528.0,4.4,548.0,4.7,7,1452.0,13.9
+3. Chronos-2 alone,2010.0,17.0,1317.0,11.1,879.0,7.5,7,3119.0,29.9
+4. + holiday flag,1820.0,15.4,1271.0,10.7,864.0,7.4,7,2718.0,26.0
+4b. + holiday flag and weather,1537.0,13.0,785.0,6.6,560.0,4.8,7,1858.0,17.8
+5. + Eid clock and weather,1460.0,12.3,928.0,7.8,573.0,4.9,7,2217.0,21.2
+"6. + Eid replay, last year",1424.0,12.0,1007.0,8.5,594.0,5.1,7,2226.0,21.3
+"6b. + Eid replay, average of past years",1352.0,11.4,924.0,7.8,596.0,5.1,7,2455.0,23.5
+6c. + last year's Eid placed in its history,1422.0,12.0,890.0,7.5,573.0,4.9,7,2183.0,20.9
+"6d. Eid effect taken out, then replayed",668.0,5.6,802.0,6.7,520.0,4.5,7,985.0,9.4
+"6e. Eid days hidden, then effect replayed",738.0,6.2,803.0,6.8,574.0,4.9,7,1141.0,10.9
+7. Average of LightGBM and 6b,997.0,8.4,603.0,5.1,515.0,4.4,7,1840.0,17.6
+7b. Average of LightGBM and 6d,637.0,5.4,549.0,4.6,481.0,4.1,7,1117.0,10.7

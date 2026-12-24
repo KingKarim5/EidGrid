@@ -1,0 +1,156 @@
+source,src_row,datetime,field,old_value,new_value,reason
+main,10,2015-04-19 00:00:00,generation_mw,6106.0,,impossible against neighbouring hours: blanked
+main,10,2015-04-19 00:00:00,demand_mw,6106.0,,"spike, no reliable replacement: blanked"
+main,583,2015-05-14 14:00:00,demand_mw,4622.0,6422.0,spike: replaced from same row generation (+ shedding)
+main,828,2015-05-25 04:00:00,demand_mw,7076.0,5076.0,spike: replaced from same row generation (+ shedding)
+uci,2622,2015-08-01 00:00:00,row,5297.0,,"duplicate hour, same demand: extra copy dropped"
+uci,2623,2015-08-01 00:00:00,row,5297.0,,"duplicate hour, same demand: extra copy dropped"
+main,2733,2015-08-09 14:00:00,demand_mw,4071.0,6716.0,spike: replaced from same row generation (+ shedding)
+uci,7917,2016-02-19 00:00:00,demand_mw,1419.0,6014.0,spike: replaced from same row generation (+ shedding)
+main,7549,2016-02-19 01:00:00,demand_mw,7055.0,,"spike, no reliable replacement: blanked"
+main,7549,2016-02-19 01:00:00,generation_mw,7055.0,,impossible against neighbouring hours: blanked
+main,7966,2016-03-06 19:00:00,demand_mw,3615.0,,"spike, no reliable replacement: blanked"
+main,10939,2016-07-03 22:00:00,demand_mw,5274.0,8080.0,spike: replaced from same row generation (+ shedding)
+main,11504,2016-07-26 14:00:00,demand_mw,4533.0,6707.0,spike: replaced from same row generation (+ shedding)
+main,12791,2016-09-16 07:00:00,generation_mw,746.0,,impossible against neighbouring hours: blanked
+main,12791,2016-09-16 07:00:00,demand_mw,746.0,,"spike, no reliable replacement: blanked"
+main,12922,2016-09-21 13:00:00,demand_mw,4175.0,7117.0,spike: replaced from same row generation (+ shedding)
+uci,13966,2016-10-07 00:00:00,row,8397.0,,"duplicate hour, same demand: extra copy dropped"
+main,13987,2016-11-04 17:00:00,demand_mw,3888.0,5537.0,spike: replaced from same row generation (+ shedding)
+main,14816,2016-12-09 21:00:00,generation_mw,80.0,,impossible against neighbouring hours: blanked
+main,14816,2016-12-09 21:00:00,demand_mw,80.0,,"spike, no reliable replacement: blanked"
+main,15728,2017-01-17 01:00:00,generation_mw,7179.0,,impossible against neighbouring hours: blanked
+main,15728,2017-01-17 01:00:00,demand_mw,7179.0,,"spike, no reliable replacement: blanked"
+main,16960,2017-03-31 02:00:00,demand_mw,4434.0,7006.0,spike: replaced from same row generation (+ shedding)
+main,17415,2017-04-19 18:00:00,demand_mw,3320.0,,"spike, no reliable replacement: blanked"
+main,17415,2017-04-19 18:00:00,generation_mw,3320.0,,impossible against neighbouring hours: blanked
+main,18062,2017-05-17 13:00:00,load_shedding,60120.0,,impossible against neighbouring hours: blanked
+main,18062,2017-05-17 13:00:00,demand_mw,74223.0,7423.0,spike: replaced from same row generation (+ shedding)
+main,18072,2017-05-17 22:00:00,demand_mw,4641.0,,"spike, no reliable replacement: blanked"
+uci,20772,2017-07-29 00:00:00,row,8221.0,,"duplicate hour, same demand: extra copy dropped"
+main,20463,2017-08-26 16:00:00,load_shedding,65359.0,,impossible against neighbouring hours: blanked
+main,20463,2017-08-26 16:00:00,demand_mw,80689.0,8068.0,spike: replaced from same row generation (+ shedding)
+main,21679,2017-10-16 10:00:00,demand_mw,73.0,,"spike, no reliable replacement: blanked"
+main,21679,2017-10-16 10:00:00,generation_mw,73.0,,impossible against neighbouring hours: blanked
+main,21695,2017-10-17 02:00:00,load_shedding,7152.0,,impossible against neighbouring hours: blanked
+main,21695,2017-10-17 02:00:00,generation_mw,883.0,,impossible against neighbouring hours: blanked
+main,23530,2018-01-04 21:00:00,demand_mw,611.0,,"spike, no reliable replacement: blanked"
+main,23530,2018-01-04 21:00:00,generation_mw,611.0,,impossible against neighbouring hours: blanked
+main,23743,2018-01-14 12:00:00,demand_mw,6.0,6021.0,spike: replaced from same row generation (+ shedding)
+uci,25021,2018-01-18 00:00:00,demand_mw,236.0,,"spike, no reliable replacement: blanked"
+uci,25021,2018-01-18 00:00:00,generation_mw,236.0,,impossible against neighbouring hours: blanked
+main,24757,2018-02-26 05:00:00,demand_mw,2515.0,,"spike, no reliable replacement: blanked"
+main,24866,2018-03-02 19:00:00,demand_mw,8002.0,,"spike, no reliable replacement: blanked"
+main,25539,2018-03-31 07:00:00,demand_mw,1774.0,,"spike, no reliable replacement: blanked"
+main,25539,2018-03-31 07:00:00,generation_mw,1774.0,,impossible against neighbouring hours: blanked
+main,26258,2018-04-30 12:00:00,demand_mw,3731.0,,"spike, no reliable replacement: blanked"
+main,31240,2018-11-25 08:00:00,demand_mw,8086.0,6086.0,spike: replaced from same row generation (+ shedding)
+main,31788,2018-12-18 09:00:00,load_shedding,45068.0,,impossible against neighbouring hours: blanked
+main,31788,2018-12-18 09:00:00,demand_mw,55639.0,5563.0,spike: replaced from same row generation (+ shedding)
+main,32084,2018-12-30 18:00:00,demand_mw,6046.0,,"spike, no reliable replacement: blanked"
+main,33052,2019-02-09 06:00:00,generation_mw,7576.0,,impossible against neighbouring hours: blanked
+main,33052,2019-02-09 06:00:00,demand_mw,7576.0,,"spike, no reliable replacement: blanked"
+main,35123,2019-05-07 09:00:00,demand_mw,4424.0,8824.0,spike: replaced from same row generation (+ shedding)
+uci,39903,2019-09-07 00:00:00,row,11343.0,,"duplicate hour, same demand: extra copy dropped"
+main,39115,2019-10-21 09:00:00,demand_mw,4614.0,8613.0,spike: replaced from same row generation (+ shedding)
+uci,43512,2020-01-31 00:00:00,row,7141.0,,"duplicate hour, same demand: extra copy dropped"
+uci,45186,2020-04-06 00:00:00,row,8237.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,45412,2020-04-16 00:00:00,demand_mw,9162.0,,"spike, no reliable replacement: blanked"
+uci,45412,2020-04-16 00:00:00,generation_mw,9162.0,,impossible against neighbouring hours: blanked
+main,43323,2020-04-16 01:00:00,demand_mw,5115.0,,"spike, no reliable replacement: blanked"
+uci,45785,2020-04-30 00:00:00,row,6209.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,44026,2020-05-15 09:00:00,demand_mw,9396.0,,"spike, no reliable replacement: blanked"
+main,44692,2020-06-12 03:00:00,demand_mw,254.0,10254.0,spike: replaced from same row generation (+ shedding)
+uci,46935,2020-06-15 00:00:00,row,10443.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,45073,2020-06-27 23:00:00,demand_mw,1053.0,10553.0,spike: replaced from same row generation (+ shedding)
+main,47814,2020-10-20 08:00:00,generation_mw,907.0,,impossible against neighbouring hours: blanked
+main,47814,2020-10-20 08:00:00,load_shedding,7348.0,,impossible against neighbouring hours: blanked
+main,47880,2020-10-23 02:00:00,demand_mw,9451.0,,"spike, no reliable replacement: blanked"
+main,48221,2020-11-06 07:00:00,demand_mw,8506.0,5806.0,spike: replaced from same row generation (+ shedding)
+main,49321,2020-12-22 05:00:00,demand_mw,556.0,5556.0,spike: replaced from same row generation (+ shedding)
+main,49367,2020-12-24 03:00:00,generation_mw,571.0,,impossible against neighbouring hours: blanked
+main,49367,2020-12-24 03:00:00,load_shedding,4626.0,,impossible against neighbouring hours: blanked
+uci,52158,2021-01-10 00:00:00,row,6520.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,55532,2021-05-25 00:00:00,row,13315.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,57908,2021-08-28 00:00:00,row,11661.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,59083,2021-10-14 00:00:00,row,13203.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,61459,2022-05-12 15:00:00,demand_mw,5095.0,9991.0,spike: replaced from same row generation (+ shedding)
+main,62030,2022-06-05 10:00:00,demand_mw,1067.0,10967.0,spike: replaced from same row generation (+ shedding)
+main,62514,2022-06-25 14:00:00,generation_mw,1816.0,,impossible against neighbouring hours: blanked
+main,62514,2022-06-25 14:00:00,load_shedding,9000.0,,impossible against neighbouring hours: blanked
+uci,65843,2022-07-11 00:00:00,row,11831.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,66567,2022-08-09 00:00:00,row,13800.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,67794,2022-09-27 00:00:00,row,13400.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,64761,2022-09-27 09:00:00,demand_mw,1190.0,11176.0,spike: replaced from same row generation (+ shedding)
+main,64935,2022-10-04 15:00:00,generation_mw,2830.0,,impossible against neighbouring hours: blanked
+main,64935,2022-10-04 15:00:00,load_shedding,7852.0,,impossible against neighbouring hours: blanked
+main,64936,2022-10-04 16:00:00,load_shedding,7199.0,,impossible against neighbouring hours: blanked
+main,64936,2022-10-04 16:00:00,generation_mw,3288.0,,impossible against neighbouring hours: blanked
+main,64937,2022-10-04 17:00:00,generation_mw,3557.0,,impossible against neighbouring hours: blanked
+main,64937,2022-10-04 17:00:00,load_shedding,6905.0,,impossible against neighbouring hours: blanked
+main,64938,2022-10-04 18:00:00,load_shedding,6799.0,,impossible against neighbouring hours: blanked
+main,64938,2022-10-04 18:00:00,generation_mw,4722.0,,impossible against neighbouring hours: blanked
+main,64939,2022-10-04 19:00:00,generation_mw,5805.0,,impossible against neighbouring hours: blanked
+main,64939,2022-10-04 19:00:00,load_shedding,6539.0,,impossible against neighbouring hours: blanked
+main,64941,2022-10-04 20:00:00,generation_mw,7194.0,,impossible against neighbouring hours: blanked
+main,64994,2022-10-07 02:00:00,load_shedding,11672.0,,impossible against neighbouring hours: blanked
+main,65095,2022-10-11 07:00:00,demand_mw,1198.0,11101.0,spike: replaced from same row generation (+ shedding)
+main,65201,2022-10-15 17:00:00,load_shedding,9098.0,,impossible against neighbouring hours: blanked
+main,65514,2022-10-28 18:00:00,demand_mw,921.0,9621.0,spike: replaced from same row generation (+ shedding)
+main,65545,2022-10-30 01:00:00,load_shedding,4847.0,,impossible against neighbouring hours: blanked
+main,65795,2022-11-09 11:00:00,demand_mw,940.0,9367.0,spike: replaced from same row generation (+ shedding)
+main,66996,2022-12-29 14:00:00,load_shedding,4171.0,,impossible against neighbouring hours: blanked
+main,67395,2023-01-15 05:00:00,generation_mw,64526500.0,,impossible against neighbouring hours: blanked
+uci,71519,2023-02-23 00:00:00,row,8569.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,71669,2023-03-01 00:00:00,row,9745.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,68747,2023-03-12 15:00:00,demand_mw,1168.0,11655.0,spike: replaced from same row generation (+ shedding)
+main,68748,2023-03-12 16:00:00,demand_mw,1156.0,11556.0,spike: replaced from same row generation (+ shedding)
+main,68799,2023-03-14 19:00:00,demand_mw,1295.0,12945.0,spike: replaced from same row generation (+ shedding)
+main,69368,2023-04-07 14:00:00,demand_mw,1268.0,11267.0,spike: replaced from same row generation (+ shedding)
+uci,72794,2023-04-15 00:00:00,row,14665.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,69573,2023-04-16 03:00:00,demand_mw,1400.0,13858.0,spike: replaced from same row generation (+ shedding)
+uci,72919,2023-04-20 00:00:00,row,15300.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,70180,2023-05-11 10:00:00,demand_mw,1330.0,13257.0,spike: replaced from same row generation (+ shedding)
+main,70194,2023-05-11 23:00:00,demand_mw,1395.0,13914.0,spike: replaced from same row generation (+ shedding)
+main,70237,2023-05-13 19:00:00,demand_mw,1385.0,13753.0,spike: replaced from same row generation (+ shedding)
+main,70242,2023-05-13 23:00:00,demand_mw,1375.0,13639.0,spike: replaced from same row generation (+ shedding)
+uci,73570,2023-05-16 00:00:00,row,11700.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,70500,2023-05-24 18:00:00,demand_mw,1587.0,10585.0,spike: replaced from same row generation (+ shedding)
+main,70504,2023-05-24 21:00:00,demand_mw,1306.0,12304.0,spike: replaced from same row generation (+ shedding)
+main,70681,2023-06-01 10:00:00,demand_mw,1380.0,13706.0,spike: replaced from same row generation (+ shedding)
+main,70736,2023-06-03 17:00:00,demand_mw,1400.0,13897.0,spike: replaced from same row generation (+ shedding)
+main,70972,2023-06-13 13:00:00,demand_mw,1300.0,12965.0,spike: replaced from same row generation (+ shedding)
+main,71170,2023-06-21 19:00:00,demand_mw,3375.0,13367.0,spike: replaced from same row generation (+ shedding)
+uci,74545,2023-06-24 00:00:00,row,13700.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,71520,2023-07-06 10:00:00,demand_mw,1293.0,11288.0,spike: replaced from same row generation (+ shedding)
+main,71560,2023-07-08 02:00:00,demand_mw,1245.0,12427.0,spike: replaced from same row generation (+ shedding)
+uci,75270,2023-07-23 00:00:00,row,14300.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,72006,2023-07-26 16:00:00,demand_mw,1400.0,13972.0,spike: replaced from same row generation (+ shedding)
+main,72387,2023-08-11 14:00:00,demand_mw,1182.0,11181.0,spike: replaced from same row generation (+ shedding)
+main,72468,2023-08-14 22:00:00,demand_mw,1400.0,13994.0,spike: replaced from same row generation (+ shedding)
+uci,76319,2023-09-04 00:00:00,row,14600.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,73678,2023-10-04 10:00:00,demand_mw,20587.0,10587.0,spike: replaced from same row generation (+ shedding)
+main,73838,2023-10-11 04:00:00,demand_mw,117000.0,11690.0,spike: replaced from same row generation (+ shedding)
+main,73929,2023-10-14 22:00:00,demand_mw,5743.0,13364.0,spike: replaced from same row generation (+ shedding)
+main,76105,2024-01-13 18:00:00,demand_mw,1005.0,10005.0,spike: replaced from same row generation (+ shedding)
+main,77180,2024-02-27 15:00:00,demand_mw,1000.0,9998.0,spike: replaced from same row generation (+ shedding)
+main,77325,2024-03-04 16:00:00,generation_mw,1026.0,,impossible against neighbouring hours: blanked
+main,77605,2024-03-16 08:00:00,demand_mw,980.0,9875.0,spike: replaced from same row generation (+ shedding)
+main,77964,2024-03-31 08:00:00,demand_mw,5627.0,,"spike, no reliable replacement: blanked"
+uci,81815,2024-04-10 00:00:00,row,12050.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,78342,2024-04-16 02:00:00,demand_mw,1330.0,13278.0,spike: replaced from same row generation (+ shedding)
+main,78348,2024-04-16 08:00:00,demand_mw,121000.0,12082.0,spike: replaced from same row generation (+ shedding)
+main,78706,2024-05-01 06:00:00,demand_mw,1440.0,14357.0,spike: replaced from same row generation (+ shedding)
+main,79138,2024-05-19 06:00:00,demand_mw,1945.0,11943.0,spike: replaced from same row generation (+ shedding)
+main,79172,2024-05-20 16:00:00,demand_mw,1290.0,12685.0,spike: replaced from same row generation (+ shedding)
+main,79517,2024-06-04 02:00:00,demand_mw,1400.0,13982.0,spike: replaced from same row generation (+ shedding)
+main,80217,2024-07-03 06:00:00,demand_mw,111140.0,11137.0,spike: replaced from same row generation (+ shedding)
+main,80246,2024-07-04 11:00:00,demand_mw,1450.0,12448.0,spike: replaced from same row generation (+ shedding)
+main,80747,2024-07-25 11:00:00,load_shedding,13500.0,,impossible against neighbouring hours: blanked
+main,80747,2024-07-25 11:00:00,demand_mw,436.0,13043.0,spike: replaced from same row generation (+ shedding)
+uci,84814,2024-08-09 00:00:00,load_shedding,13800.0,,impossible against neighbouring hours: blanked
+uci,84814,2024-08-09 00:00:00,demand_mw,143.0,13650.0,spike: replaced from same row generation (+ shedding)
+uci,87239,2024-11-13 00:00:00,row,10911.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,88988,2025-01-22 00:00:00,row,9160.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+uci,90338,2025-03-17 00:00:00,row,14405.0,,"duplicate hour, values differ: kept the one closest to neighbouring hours"
+main,94241,2026-02-08 02:00:00,demand_mw,5878.0,8578.0,spike: replaced from same row generation (+ shedding)

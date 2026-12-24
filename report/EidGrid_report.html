@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>EidGrid: can AI forecasters see Eid coming?</title><style>
+@page{size:A4;margin:11mm 14mm}body{font:9.2pt/1.36 "Segoe UI",sans-serif;color:#191919;margin:0}h1{font-size:19pt;margin:0 0 1mm}h2{font-size:11pt;margin:2.6mm 0 .7mm}p{margin:0 0 1.4mm}.sub{color:#666;margin-bottom:3mm}
+.key{border-left:3px solid #257de0;padding:0 0 0 3.5mm;margin:0 0 3mm}table{border-collapse:collapse;width:100%;margin:1mm 0 2mm;font-size:9pt}th,td{text-align:right;padding:.8mm 1.5mm;border-bottom:1px solid #e7e7e7}th:first-child,td:first-child{text-align:left}th{color:#666;font-weight:600}tr.b td{font-weight:700}img{width:100%;display:block;margin:1mm 0 1.5mm}ul{margin:0 0 1.5mm;padding-left:4.5mm}li{margin-bottom:.8mm}.n{color:#666;font-size:8.3pt}.pb{break-before:page}</style></head><body>
+<h1>EidGrid: can AI forecasters see Eid coming?</h1><p class="sub">Forecasting Bangladesh's hourly electricity demand around Eid, 2015 to 2026</p>
+<div class="key"><p><b>Not on its own, a week ahead.</b> Chronos-2, a pretrained forecasting model, missed demand around the 2024 and 2025 Eids by 17% on average, barely better than copying last week. Taking past Eid effects out of its history, then putting the average past effect back into its forecast, cut that to 5.6%. At the two Eids of 2026, opened once at the end, the same fix cut its error from 29.9% to 9.4%.</p></div>
+<h2>Why Eid is hard for these models</h2>
+<p>Chronos-2 reads at most 8,192 hours of history, or 341 days. The same Eid returns after 354 or 355 days, so last year's Eid is always just out of view in hourly data. The effect is large: across 22 Eids from 2015 to 2025, demand on Eid day was <b>20.8% lower</b> than on matching days (95% interval 17.4% to 24.5%), about 2,100 MW. With temperature and humidity differences removed, the drop is 21.1%.</p>
+<h2>Data</h2>
+<p>Three public copies of the national grid's hourly records were compared. One had a clock running an hour early, shown by its solar output centring on 11:05 instead of noon. Another was missing almost every midnight reading; 3,632 were restored from the first after its clock was fixed, and 99.4% of those agree with the third copy. Weather is hourly temperature and humidity for eight cities, weighted by population.</p>
+<h2>The contest</h2>
+<p>Every method forecast the same hours, the day before and 7 days ahead. "Around Eid" means 2 days before to 7 days after. Choices were made on the 16 Eids of 2016 to 2023 and written down before 2024 and 2025 were scored. To check that nothing leaks from the future, all demand after each forecast moment was corrupted: no forecast changed. That check had caught one small leak; fixing it moved no score by more than 14 MW and changed no choice.</p>
+<img src="../outputs/contest_errors.png" alt="Average error by method, 7 days ahead">
+<ul><li><b>Simply showing the model past Eids did little.</b> As an extra input (6, 6b) or placed in its history (6c), replay left the week-ahead error at 11% to 12% in 2024 and 2025, and did not help in 2026.</li>
+<li><b>Taking the effect out and replaying it worked (6d).</b> Over the six unseen Eids it beat Chronos-2 with a holiday flag and weather at all six, and a trained LightGBM model at five of six, with 23% less error than LightGBM. In the tuning years it beat LightGBM the day before but only tied with it a week ahead.</li>
+<li><b>It is specific to Eid.</b> On ordinary days the gain is small, and in Ramadan LightGBM is clearly better a week ahead (4.2% against 6.7%).</li></ul>
+<div class="pb"></div>
+<table><tr><th>Average error around Eid, MW (%)</th><th>2024-25, day before</th><th>2024-25, 7 days</th><th>2026, day before</th><th>2026, 7 days</th></tr>
+<tr><td>Same hour last week</td><td>2,103 (17.8)</td><td>2,103 (17.8)</td><td>3,703 (35.5)</td><td>3,703 (35.5)</td></tr><tr><td>LightGBM, trained</td><td>576 (4.9)</td><td>843 (7.1)</td><td>783 (7.5)</td><td>1,321 (12.7)</td></tr><tr><td>Chronos-2 alone</td><td>641 (5.4)</td><td>2,010 (17.0)</td><td>956 (9.2)</td><td>3,119 (29.9)</td></tr><tr><td>Chronos-2, holiday flag and weather</td><td>622 (5.3)</td><td>1,537 (13.0)</td><td>759 (7.3)</td><td>1,858 (17.8)</td></tr>
+<tr class="b"><td>Chronos-2, Eid effect taken out then replayed</td><td>413 (3.5)</td><td>668 (5.6)</td><td>515 (4.9)</td><td>985 (9.4)</td></tr><tr><td>Average of that and LightGBM</td><td>434 (3.7)</td><td>637 (5.4)</td><td>607 (5.8)</td><td>1,117 (10.7)</td></tr></table>
+<p class="n">The average of the two was the best method in the tuning years, so it was the planned pick. It led only once in these four columns.</p>
+<img style="width:86%;margin:0 auto" src="../outputs/contest_examples.png" alt="Forecasts against actual demand for four Eids">
+<h2>Is short memory the cause?</h2>
+<p>Partly, it seems. On daily averages, Chronos-2 can see all the past years at once. There, telling it how many days away Eid is cut the week-ahead error around the 2024 and 2025 Eids from 9.4% to 5.2%, and adding replay gave nothing more. In hourly data the same information barely helped (13.0% to 12.3%).</p>
+<h2>When the moon decides the date</h2>
+<p>Eid al-Fitr's date is settled the evening before. For ten of them, week-ahead forecasts (the average of LightGBM and 6d) were made for the true date, the other possible date, and the average of both. Errors were 698, 679 and 646 MW. Planning for both dates cost nothing, and a one-day mistake mattered less than ordinary forecast error.</p>
+<h2>What the errors cost</h2>
+<p>If a missing megawatt costs five times as much as an idle one, a safety margin learned from past Eids (4% the day before, 6% a week ahead) cut the cost of errors in 2024 and 2025 by 41% and 35% against using the same averaged forecast as it is. A week ahead, a flat 10% margin did just as well; the day before, the learned margin was a third cheaper.</p>
+<h2>Limits</h2>
+<ul><li>Only six Eids were unseen, four in 2024 and 2025 and two in 2026. That supports the result but does not settle it. The Eid effect had been measured through 2025 before these methods were designed, so only 2026 was fully untouched.</li>
+<li>Weather is what actually happened, not a forecast, so real week-ahead errors would be larger for every method that uses it.</li>
+<li>Only generation is published for 2026. Its drops were up to twice as deep as usual, in a year of fuel shortages and a cool Eid al-Fitr, and every method did worse.</li>
+<li>Chronos-2 may have seen older grid data in training. The 2026 Eids came after its release.</li>
+<li>Removing a known seasonal effect and adding it back is an old idea. What is tested here is applying it to a pretrained model for a moving holiday.</li></ul>
+<p class="n">Data: Shekh and Rafi (2026), doi:10.17632/vpk8spw2mm.1; BengalGrid, doi:10.17632/xx9dhmy9rj.2; PGCB hourly generation, UCI, doi:10.24432/C59P6V. Weather: Open-Meteo archive. Model: amazon/chronos-2. Intervals come from resampling whole Eids.</p>
+</body></html>

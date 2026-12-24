@@ -1,0 +1,11 @@
+Written 2026-12-25 00:34 before any 2024, 2025 or 2026 result was looked at.
+Chosen on the 16 Eids of 2016 to 2023:
+  Chronos-2 setup: 6d "effect" (past Eid effects divided out of the history, normal week forecast with weather, average past Eid effect multiplied back in)
+  Best overall: 7b "blend_effect" (plain average of LightGBM and 6d)
+Main comparisons for the test, 7 days ahead, Eid window (day -2 to +7): 6d against 4b (holiday flag and weather), 6d against LightGBM, 7b against LightGBM.
+Tried and dropped: replay as an extra input (6, 6b), last year's Eid placed in the history (6c), Eid days hidden (6e: better 7 days ahead, 574 against 613 MW, but much worse the day before, 607 against 372 MW).
+
+Added 2026-12-25 01:09, before the 2026 Eids were opened:
+  A small leak was found and fixed after the 2024-2025 scores were first seen: the replay feature filled gaps with a daily shape averaged over all years. It touched LightGBM, 6, 6b, 7 and 7b. Scores moved by 0 to 14 MW and the choice did not change.
+  Final test: Eid al-Fitr 21 March 2026 and Eid al-Adha 28 May 2026, day -2 to +7, on generation (demand is not published for 2026). All setups run once, nothing tuned afterwards.
+  Main comparisons, 7 days ahead: 6d against 4b, 6d against LightGBM, 7b against LightGBM. Two Eids can support or contradict the 2024-2025 result, not prove it.

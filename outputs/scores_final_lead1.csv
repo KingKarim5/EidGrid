@@ -1,0 +1,16 @@
+,eid mae,eid pct
+1. Same hour last week,3703.0,35.5
+1b. Last week x average past Eid effect,2156.0,20.7
+"2. LightGBM, trained",783.0,7.5
+2b. LightGBM without replay,851.0,8.2
+3. Chronos-2 alone,956.0,9.2
+4. + holiday flag,890.0,8.5
+4b. + holiday flag and weather,759.0,7.3
+5. + Eid clock and weather,743.0,7.1
+"6. + Eid replay, last year",745.0,7.1
+"6b. + Eid replay, average of past years",721.0,6.9
+6c. + last year's Eid placed in its history,729.0,7.0
+"6d. Eid effect taken out, then replayed",515.0,4.9
+"6e. Eid days hidden, then effect replayed",1359.0,13.0
+7. Average of LightGBM and 6b,712.0,6.8
+7b. Average of LightGBM and 6d,607.0,5.8
