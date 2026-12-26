@@ -1,8 +1,14 @@
 # EidGrid: can AI forecasters see Eid coming?
 
+**Built with:** Python, SQL (DuckDB), pandas, LightGBM, Chronos-2, PyTorch, Streamlit
+
+**[Open the live dashboard](https://eidgrid-l36pbkplgkqqysryraavpk.streamlit.app/)**
+
 Measuring how Eid changes Bangladesh's electricity demand, then testing whether pretrained forecasting models can predict it.
 
 **Short answer:** not on its own, a week ahead. Chronos-2 missed demand around the 2024 and 2025 Eids by 17%. Taking past Eid effects out of its history and replaying the average effect afterwards cut that to 5.6%, and from 29.9% to 9.4% at the two 2026 Eids, which were opened once at the end.
+
+![Week-ahead forecasts against actual demand](outputs/contest_examples.png)
 
 The two-page report is [report/EidGrid_report.pdf](report/EidGrid_report.pdf).
 
@@ -52,7 +58,7 @@ Across 22 Eids (2015 to 2025), national demand on Eid day is **20.8% lower** tha
 1. **The UCI copy's clock is one hour early.** Its solar output centres on about 11:05; the other two files centre on about 12:05, which is solar noon. Moved forward one hour, UCI demand matches the main file on more than 99% of shared hours every year. See `outputs/clock_check.txt`.
 2. **The main file has almost no midnight readings.** 3,632 midnights were filled from UCI after the clock fix. 99.4% of the filled hours match BengalGrid's generation. UCI stops on 17 June 2025, so later midnights stay blank.
 3. **Typing errors.** 85 demand spikes: 63 repaired from the same row's generation plus load shedding, 22 blanked. All 155 corrections are in `outputs/corrections_log.csv`. Nothing is interpolated.
-4. **Recorded demand already includes load shedding.** Do not add it again, which the brief suggests.
+4. **Recorded demand already includes load shedding.** Do not add it again.
 
 ## Folders
 
@@ -64,12 +70,15 @@ Across 22 Eids (2015 to 2025), national demand on Eid day is **20.8% lower** tha
 | `sql/clean.sql`, `src/` | Cleaning rules and scripts |
 | `data/` | Eid and Ramadan dates with sources, raw files, database |
 
-`data/raw/`, the database, `logs/`, `docs/` (the project brief) and `archive/` stay out of git. Do not edit anything in `data/raw/`.
+`data/raw/`, the database, `logs/`, `docs/` and `archive/` stay out of git. Do not edit anything in `data/raw/`.
 
 ## Open the dashboard
 
+Use the [live version](https://eidgrid-l36pbkplgkqqysryraavpk.streamlit.app/), or run it on your own computer:
+
 ```powershell
-& "$HOME\.venvs\eidgrid\Scripts\python.exe" -m streamlit run app\dashboard.py
+pip install -r app/requirements.txt
+streamlit run app/dashboard.py
 ```
 
 ## Run it again
@@ -99,3 +108,7 @@ The three grid datasets come from the Power Grid Company of Bangladesh's public 
 - BengalGrid, Mendeley Data, doi:10.17632/xx9dhmy9rj.2
 - PGCB Hourly Generation Dataset (Bangladesh), UCI, doi:10.24432/C59P6V
 - Weather: Open-Meteo historical archive, CC BY 4.0
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The data keeps the CC BY 4.0 terms above.
